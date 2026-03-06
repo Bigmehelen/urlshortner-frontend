@@ -10,7 +10,7 @@ export const authApi = createApi({
   endpoints: (builder) => ({
     registerUser: builder.mutation({
       query: (data)=> ({ 
-        url: "/register",
+        url: "/api/register",
         method: "POST",
         body: data,
         headers: {
@@ -20,7 +20,7 @@ export const authApi = createApi({
     }),
     loginUser: builder.mutation({
       query: (data) => ({
-        url: "/login",
+        url: "/api/login",
         method: "POST",
         body: data,
         headers: {
