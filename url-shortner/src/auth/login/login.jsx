@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styles from "./login.module.css";
 import { Link, useNavigate } from 'react-router-dom';
-import { useLoginUserMutation } from '../../services/userAuthApi';
+import { useLoginUserMutation } from '../../api/AuthApi';
 
 const Login = () => {
     const userProfile = {
@@ -35,7 +35,7 @@ const Login = () => {
         <div className={styles.loginBg}>
             <div className={styles.loginCard}>
                 <div className={styles.logoArea}>
-                    <img src="/logo192.png" alt="Logo" className={styles.logoImg} />
+                    <img src="/urlimage.webp" alt="Logo" className={styles.logoImg} />
                 </div>
                 <h2 className={styles.loginTitle}>Sign In</h2>
                 <form className={styles.loginForm} onSubmit={handleLogin}>

@@ -36,7 +36,7 @@ const Register = () => {
         <div className={styles.registerBg}>
             <div className={styles.registerCard}>
                 <div className={styles.logoArea}>
-                    <img src="/logo192.png" alt="Logo" className={styles.logoImg} />
+                    <img src="/urlimage.webp" alt="Logo" className={styles.logoImg} />
                 </div>
                 <h2 className={styles.registerTitle}>Create Account</h2>
                 <form className={styles.registerForm} onSubmit={handleRegister}>
