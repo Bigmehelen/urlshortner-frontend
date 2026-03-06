@@ -64,7 +64,7 @@ const Login = () => {
                 {errorMsg && <div className={styles.errorMsg}>{errorMsg}</div>}
                 <div className={styles.linkToRegister}>
                     <span>Don't have an account?</span>
-                    <Link to="/register" className={styles.register_tag}>Sign up</Link>
+                    <Link to="/register" className={styles.register_tag}> Create  an Acount </Link>
                 </div>
             </div>
         </div>
