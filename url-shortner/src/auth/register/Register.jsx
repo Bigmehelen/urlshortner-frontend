@@ -25,7 +25,7 @@ const Register = () => {
         try {
             let response = await postData(user).unwrap();
             if (response) {
-                setTimeout(() => navigate('/urlshortner'), 1200);
+                setTimeout(() => navigate('/urlshortner', { replace: true }), 1200);
             }
         } catch (error) {
             setErrorMsg("Registration failed. Please check your details and try again.");

@@ -24,7 +24,7 @@ const Login = () => {
         try {
             let response = await postData(user).unwrap();
             if (response) {
-                setTimeout(() => navigate('/urlshortner'), 1200);
+                setTimeout(() => navigate('/urlshortner', { replace: true }), 1200);
             }
         } catch (error) {
             setErrorMsg("Invalid email or password. Please try again.");
