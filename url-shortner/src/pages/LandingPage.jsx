@@ -16,9 +16,9 @@ const LandingPage = () => {
   return (
     <div className={styles.landingContainer}>
       <div className={styles.landingCard}>
-        {/* <div className={styles.logoArea}>
-          <img src="/logo192.png" alt="Logo" className={styles.logoImg} />
-        </div> */}
+        <div className={styles.logoArea}>
+          <img src="/urlimage.webp" alt="Logo" className={styles.logoImg} />
+        </div>
         <h1 className={styles.title}>URL Shortener</h1>
         <p className={styles.subtitle}>Make your links shorter and shareable</p>
         
